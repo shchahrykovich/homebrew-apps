@@ -1,8 +1,8 @@
 # Source of the Homebrew cask for Freehand Rust. scripts/publish.sh writes the version and sha256 of each release
 # into it and copies it to shchahrykovich/homebrew-apps as Casks/freehand-rust.rb.
 cask "freehand-rust" do
-  version "0.1.5-r3"
-  sha256 "c7ae86d4d2ed1995cbdf0cf39bce18a17a386c33f0dd0efd356669b65d0c6b7f"
+  version "0.1.5-r4"
+  sha256 "6cfa07249638ea0f0c18ce5cf78077392136162484b9edd893beecc997e21534"
 
   url "https://github.com/shchahrykovich/FreeHand-Rust/releases/download/v#{version}/freehand-rust-#{version}.dmg"
   name "Freehand Rust"
