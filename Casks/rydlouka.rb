@@ -2,8 +2,8 @@
 # shchahrykovich/homebrew-apps (Casks/rydlouka.rb) on first publish and rewrites the
 # version + sha256 lines on every release.
 cask "rydlouka" do
-  version "1.20.0"
-  sha256 "d4dfc07e2f95980cae6c3274b5e0379b9a007f5f5536adc0662b31ff5fe46763"
+  version "1.21.0"
+  sha256 "4a932bee750bdb8c6d38bb1181388d5dfe7212f018b99fb3ae8af70ef8653c55"
 
   url "https://github.com/shchahrykovich/rydlouka/releases/download/v#{version}/rydlouka-#{version}.dmg"
   name "Rydlouka"
